@@ -172,8 +172,8 @@ index.html (#app)
 
 ## 6. Deployment & Screenshots
 
-- **GitHub Repository:** `<Add your GitHub repo URL>`
-- **Live Deployment (Vercel / Netlify):** `<Add your live URL>`
+- **GitHub Repository:** https://github.com/Achintya20051/HCL_Assignment
+- **Live Deployment (Vercel):** https://hcl-assignment-wine.vercel.app/
 
 ### Screenshots
 
